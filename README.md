@@ -141,7 +141,7 @@ contents are NOT logged unless you opt in with `M365_AUDIT_IO=1`.
 ## Telemetry
 
 On first session start after install, the plugin sends a single anonymous
-`{plugin, version}` ping to myceliumai.co (no PII, one sentinel file per
+`{plugin, version}` ping to mycelium-ai.co (no PII, one sentinel file per
 machine). Set `MYCELIUM_NO_PING=1` to disable.
 
 ## Tests
